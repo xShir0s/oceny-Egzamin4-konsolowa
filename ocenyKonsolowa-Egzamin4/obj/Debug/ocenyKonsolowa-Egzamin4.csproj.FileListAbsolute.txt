@@ -1,0 +1,8 @@
+C:\Users\5m\Desktop\ocenyKonsolowa-Egzamin4\ocenyKonsolowa-Egzamin4\bin\Debug\ocenyKonsolowa-Egzamin4.exe.config
+C:\Users\5m\Desktop\ocenyKonsolowa-Egzamin4\ocenyKonsolowa-Egzamin4\bin\Debug\ocenyKonsolowa-Egzamin4.exe
+C:\Users\5m\Desktop\ocenyKonsolowa-Egzamin4\ocenyKonsolowa-Egzamin4\bin\Debug\ocenyKonsolowa-Egzamin4.pdb
+C:\Users\5m\Desktop\ocenyKonsolowa-Egzamin4\ocenyKonsolowa-Egzamin4\obj\Debug\ocenyKonsolowa-Egzamin4.csproj.AssemblyReference.cache
+C:\Users\5m\Desktop\ocenyKonsolowa-Egzamin4\ocenyKonsolowa-Egzamin4\obj\Debug\ocenyKonsolowa-Egzamin4.csproj.CoreCompileInputs.cache
+C:\Users\5m\Desktop\ocenyKonsolowa-Egzamin4\ocenyKonsolowa-Egzamin4\obj\Debug\ocenyKonsolowa-Egzamin4.exe
+C:\Users\5m\Desktop\ocenyKonsolowa-Egzamin4\ocenyKonsolowa-Egzamin4\obj\Debug\ocenyKonsolowa-Egzamin4.pdb
+C:\Users\5m\Desktop\ocenyKonsolowa-Egzamin4\ocenyKonsolowa-Egzamin4\obj\Debug\ocenyKonsolowa-Egzamin4.exe.config
